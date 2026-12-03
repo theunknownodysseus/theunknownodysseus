@@ -14,15 +14,22 @@
 
   <br />
 
-  <a href="https://komarev.com/ghpvc/?username=theunknownodysseus">
-    <img src="https://komarev.com/ghpvc/?username=theunknownodysseus&style=for-the-badge&color=483D8B" alt="Profile views" />
-  </a>
   <a href="https://github.com/theunknownodysseus?tab=followers">
     <img src="https://img.shields.io/github/followers/theunknownodysseus?style=for-the-badge&logo=github&label=Followers&color=181717" alt="GitHub followers" />
   </a>
   <a href="https://github.com/theunknownodysseus?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-Explore-6A5ACD?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
   </a>
+
+  <br />
+
+  <a href="https://u8views.com">Set up profile view tracking with u8views</a>
+  <!--
+    Once you sign in to u8views with GitHub, copy the personal badge snippet from your u8views profile
+    and replace the setup link above with it. The profile ID is assigned by u8views; do not guess it.
+    Badge format:
+    [![Profile views](https://u8views.com/api/v1/github/profiles/YOUR_U8VIEWS_PROFILE_ID/views/day-week-month-total-count.svg)](https://u8views.com/github/theunknownodysseus)
+  -->
 
 </div>
 
@@ -52,104 +59,53 @@ I enjoy understanding how things work, turning ideas into usable products, and t
 
 ## Tech Stack & Tools
 
-I work across the stack and pick tools based on the problem rather than sticking to a single ecosystem.
+I work across the stack and choose tools based on the problem. The animated icon row is powered by [icon-marquee](https://github.com/gian-gg/icon-marquee), while the grouped skill icons use [Skill Icons](https://github.com/tandpfun/skill-icons).
 
-### Languages & Web Fundamentals
+<p align="center">
+  <img src="https://icon-marquee.giann.dev/v1/marquee?i=c,java,python,javascript,typescript,html,css,reactjs,vite,tailwindcss,nodejs,expressjs,flask,fastapi,graphql,mongodb,postgresql,mysql,docker,amazonwebservices,github,githubactions,electron,figma,adobephotoshop,adobeillustrator,clipstudiopaint,krita,linux&width=1200" alt="Scrolling technology stack icons" width="100%" />
+</p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+### Programming Languages & Web Fundamentals
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,java,py,js,ts,html,css&perline=7" alt="C, Java, Python, JavaScript, TypeScript, HTML and CSS icons" />
 </p>
 
 ### Frontend Development
 
-<p align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white" alt="Zustand" />
-  <img src="https://img.shields.io/badge/Responsive_Design-6A5ACD?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Responsive design" />
-  <img src="https://img.shields.io/badge/Component_Architecture-3178C6?style=for-the-badge&logo=react&logoColor=white" alt="Component architecture" />
-  <img src="https://img.shields.io/badge/State_Management-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="State management" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind&perline=6" alt="React, Vite and Tailwind CSS icons" />
 </p>
 
-### Backend & APIs
+### Backend Development & APIs
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-  <img src="https://img.shields.io/badge/RBAC-6A5ACD?style=for-the-badge&logo=auth0&logoColor=white" alt="Role-based access control" />
-  <img src="https://img.shields.io/badge/Webhooks-FF6C37?style=for-the-badge&logoColor=white" alt="Webhooks" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,graphql&perline=6" alt="Node.js, Express, Flask, FastAPI and GraphQL icons" />
 </p>
 
 ### Databases & Data
 
-<p align="left">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white" alt="Pinecone" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Data_Modelling-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="Data modelling" />
-  <img src="https://img.shields.io/badge/ETL-2496ED?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="ETL" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&perline=6" alt="MongoDB, MySQL and PostgreSQL icons" />
 </p>
 
-### AI, Machine Learning & LLM Applications
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Generative_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Generative AI" />
-  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Large language models" />
-  <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Retrieval-augmented generation" />
-  <img src="https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge&logo=openrouter&logoColor=white" alt="OpenRouter" />
-  <img src="https://img.shields.io/badge/Cohere-39594D?style=for-the-badge&logo=cohere&logoColor=white" alt="Cohere" />
-  <img src="https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Sentence Transformers" />
-  <img src="https://img.shields.io/badge/Vector_Search-0081CB?style=for-the-badge&logo=weaviate&logoColor=white" alt="Vector search" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-7B42BC?style=for-the-badge&logo=probot&logoColor=white" alt="Prompt engineering" />
-</p>
+Additional tools: **Pinecone, Pandas, Zustand, Sentence Transformers, OpenRouter, Cohere, REST APIs, JWT, RBAC, webhooks, semantic search and ETL workflows.**
 
 ### DevOps, Desktop & Developer Tools
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS EC2" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-  <img src="https://img.shields.io/badge/Node--PTY-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node-PTY" />
-  <img src="https://img.shields.io/badge/Chokidar-555555?style=for-the-badge&logoColor=white" alt="Chokidar" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,linux,electron,postman,vscode&perline=9" alt="Git, GitHub, GitHub Actions, Docker, AWS, Linux, Electron, Postman and VS Code icons" />
 </p>
 
-### Design, Illustration & Creative Tools
+### Design & Creative Tools
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop" />
-  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" alt="Adobe Illustrator" />
-  <img src="https://img.shields.io/badge/Clip_Studio_Paint-2B2B2B?style=for-the-badge&logoColor=white" alt="Clip Studio Paint" />
-  <img src="https://img.shields.io/badge/Krita-3BABFF?style=for-the-badge&logo=krita&logoColor=white" alt="Krita" />
-  <img src="https://img.shields.io/badge/MediBang_Paint-00A5E5?style=for-the-badge&logoColor=white" alt="MediBang Paint" />
-  <img src="https://img.shields.io/badge/FireAlpaca-4A90E2?style=for-the-badge&logoColor=white" alt="FireAlpaca" />
-  <img src="https://img.shields.io/badge/Digital_Illustration-FF69B4?style=for-the-badge&logoColor=white" alt="Digital illustration" />
-  <img src="https://img.shields.io/badge/Storyboarding-8A2BE2?style=for-the-badge&logo=storyblok&logoColor=white" alt="Storyboarding" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=figma,ps&perline=4" alt="Figma and Photoshop icons" />
 </p>
 
+Additional tools: **Adobe Illustrator, Clip Studio Paint, Krita, MediBang Paint and FireAlpaca.**
+
+I also work with **UI design, visual identity, digital illustration, character design, storyboarding, page composition, lettering, and comic production.**
 ---
 
 ## Featured Projects
@@ -355,6 +311,8 @@ Coursework and learning interests: Data Structures and Algorithms, Object-Orient
 
 ## GitHub Analytics
 
+The isometric contribution calendar below is generated by [lowlighter/metrics](https://github.com/lowlighter/metrics). Add the included workflow and configure the `METRICS_TOKEN` repository secret to generate it.
+
 <div align="center">
 
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=theunknownodysseus&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&bg_color=0D1117&title_color=7AA2F7&icon_color=BB9AF7&text_color=C9D1D9&rank_icon=github" alt="Varun's GitHub statistics" />
@@ -366,7 +324,7 @@ Coursework and learning interests: Data Structures and Algorithms, Object-Orient
 
   <br />
 
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=theunknownodysseus&bg_color=0D1117&color=C9D1D9&line=7AA2F7&point=BB9AF7&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+  <img width="95%" src="./metrics.plugin.isocalendar.svg" alt="Isometric GitHub contribution calendar with activity statistics, generated by GitHub Metrics" />
 
   <br />
 
@@ -406,9 +364,14 @@ Full-Stack Development · Frontend Engineering · Backend Engineering · Softwar
 
 <div align="center">
 
-  ### Thanks for stopping by!
+  <h3>
+    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Animated Fluent handshake icon" width="30" height="30" />
+    Thanks for stopping by!
+  </h3>
 
   *I believe good engineering comes from understanding the problem, building with intention, and being willing to learn whatever is necessary to get the work done.*
+
+  <sub>Handshake visual from <a href="https://github.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis">Animated Fluent Emojis</a>.</sub>
 
   <a href="https://github.com/theunknownodysseus">
     <img src="https://img.shields.io/badge/Back_to_my_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Back to GitHub" />
